@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — a two-player fighting game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #160a1e;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+  }
+  canvas {
+    display: block;
+    background: #2b1a4e;
+    box-shadow: 0 0 60px rgba(255, 122, 47, 0.25);
+  }
+  footer {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #c9b8d6;
+    text-align: center;
+    line-height: 1.6;
+  }
+  footer b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540"></canvas>
+<footer>
+  <b>Player 1 (ROKO):</b> A/D move &middot; W jump &middot; S crouch / S+away block &middot; F jab &middot; G roundhouse &middot; H special &nbsp;&nbsp;|&nbsp;&nbsp;
+  <b>Player 2 (MIRA):</b> &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; crouch / &darr;+away block &middot; K jab &middot; L roundhouse &middot; ; special<br>
+  First to 2 rounds wins &middot; Enter starts &middot; R rematch &middot; M mute &middot; Blocking halves damage &middot; Crouching ducks projectiles
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
